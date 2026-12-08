@@ -6,7 +6,7 @@ export const contacts = [
   {
     id: 2,
     icon: <FaTelegramPlane />,
-    link: "https://t.me/JijekCom",
+    link: "https://t.me/eugeniyaMass",
     ariaLabel: 'telegram'
   },
   { id: 3, icon: <FaLinkedinIn />, link: "https://www.linkedin.com/in/eugenia-mas/", ariaLabel: 'linked-in' },
